@@ -80,3 +80,4 @@ run_timestamp,outcome,msg_kind,events_detected,events_filtered,skip_reason,posit
 2026-12-17 01:46:04,sent,daily,1,7,,24,2026-12-15,2026-12-07,2026-12-11,yes
 2026-12-17 22:43:06,skipped,,3,4,daily CAR result already sent today (use --force to re-send),23,2026-12-17,2026-12-07,2026-12-11,yes
 2026-12-18 22:16:01,sent,daily,9,3,,22,2026-12-18,2026-12-14,2026-12-18,yes
+2026-12-19 21:23:40,sent,daily,2,7,,22,2026-12-18,2026-12-14,2026-12-18,yes
